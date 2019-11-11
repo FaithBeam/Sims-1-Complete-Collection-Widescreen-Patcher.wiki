@@ -1,3 +1,5 @@
+Right click, open image in new tab to see full size.
+
 # 640x480
 ![640x480](https://i.imgur.com/tdBkOol.png)
 
