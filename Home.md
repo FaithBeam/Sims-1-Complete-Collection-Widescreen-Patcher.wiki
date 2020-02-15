@@ -12,3 +12,6 @@ That's right! You can go even lower than the default 800x600 resolution if you s
 
 # 2560x1440
 ![2560x1440](https://i.imgur.com/a1Hslov.png)
+
+# 3840x2160
+![3840x2160](https://i.imgur.com/Wq6ELEE.jpg)
