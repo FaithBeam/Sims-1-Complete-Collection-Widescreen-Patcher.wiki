@@ -1,7 +1,6 @@
 Right click, open image in new tab to see full size.
 
 # 640x480
-That's right! You can go even lower than the default 800x600 resolution if you so choose!
 ![640x480](https://i.imgur.com/tdBkOol.png)
 
 # 1280x720
