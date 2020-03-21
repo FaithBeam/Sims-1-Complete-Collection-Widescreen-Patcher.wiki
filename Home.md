@@ -12,5 +12,8 @@ Right click, open image in new tab to see full size.
 # 2560x1440
 ![2560x1440](https://i.imgur.com/a1Hslov.png)
 
+# 2880x1620
+![2880x1620](https://i.imgur.com/zi26pfF.png)
+
 # 3840x2160
 ![3840x2160](https://i.imgur.com/Wq6ELEE.jpg)
