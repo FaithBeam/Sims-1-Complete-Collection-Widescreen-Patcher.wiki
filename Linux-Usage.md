@@ -1,0 +1,7 @@
+Sims1WidescreenPatcher can be used on Linux through WINE. You need to:
+1. Create a 32-bit wineprefix
+2. Install dotnet40 with winetricks
+3. Run Sims1WidescreenPatcher.exe in its current directory with WINE
+
+I like [Lutris](https://lutris.net/) to manage my wine prefixes.
+![](https://i.imgur.com/veti6RK.png)
