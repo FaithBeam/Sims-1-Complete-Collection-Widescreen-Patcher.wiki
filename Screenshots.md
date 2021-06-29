@@ -6,6 +6,9 @@ Right click, open image in new tab to see full size.
 # 1280x720
 ![1280x720](https://i.imgur.com/RQl4LxY.png)
 
+# 1366x768
+![1366x768](https://i.imgur.com/i8aZ0TP.jpg)
+
 # 1920x1080
 ![1920x1080](https://i.imgur.com/0tx40lY.png)
 
