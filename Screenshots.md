@@ -1,4 +1,5 @@
 Right click, open image in new tab to see full size.
+I think 1280x720 and 1366x768 are the best widescreen resolutions for The Sims 1.
 
 # 640x480
 ![640x480](https://i.imgur.com/tdBkOol.png)
