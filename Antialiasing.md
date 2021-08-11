@@ -1,3 +1,5 @@
+**The last version to include dgVoodoo2 is [1.23.0-beta.2](https://github.com/FaithBeam/Sims-1-Complete-Collection-Widescreen-Patcher/releases/tag/1.23.0-beta.2)**
+
 You can add MSAA through dgvoodoo2. It effects:
 
 1. Characters
