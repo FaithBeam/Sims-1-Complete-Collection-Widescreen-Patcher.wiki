@@ -1,3 +1,19 @@
+# v2.0.2
+**10/15/2021**
+
+**Fixes**
+* Fix bug where the application wouldn't accept custom resolutions manually typed in the resolution combobox
+
+**Improvements**
+* Move DI up to the App layer
+* Improve the resolution validation regex
+
+# v2.0.1
+**10/14/2021**
+
+**Improvements**
+* Do dependency injection for services in MainViewModel
+
 # v2.0.0
 **10/12/2021**
 
