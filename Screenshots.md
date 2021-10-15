@@ -4,6 +4,10 @@ I think 1280x720 and 1366x768 are the best 16:9 resolutions for The Sims 1.
 # 640x480
 ![640x480](https://i.imgur.com/tdBkOol.png)
 
+# 777x777
+Non-standard resolutions work in windowed mode too!
+![777x777](https://i.imgur.com/cJfuaJf.jpg)
+
 # 1280x720
 ![1280x720](https://i.imgur.com/RQl4LxY.png)
 
