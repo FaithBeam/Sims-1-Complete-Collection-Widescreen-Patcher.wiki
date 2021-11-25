@@ -1,3 +1,10 @@
+# v2.0.3
+**11/25/2021**
+
+* Brought back the dialog that tells the user when they have an invalid Sims exe
+* Use Microsoft.Toolkit.Mvvm instead of writing my own base classes for MVVM
+* Made some classes static
+
 # v2.0.2
 **10/15/2021**
 
