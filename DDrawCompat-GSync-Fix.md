@@ -1,4 +1,4 @@
-DDrawCompat is incompatible with GSync in The Sims 1. This causes the game to crash on startup if you have GSync enabled globally and the game is fullscreen. To fix this, you should add an exception for The Sims in the Nvidia Control Panel to run as the Fixed Refresh Monitor Technology.
+DDrawCompat is incompatible with GSync for The Sims 1. This causes the game to crash on startup if you have GSync enabled globally and the game is fullscreen. To fix this, you should add an exception for The Sims in the Nvidia Control Panel to run as the Fixed Refresh Monitor Technology.
 
 The steps are:
 
