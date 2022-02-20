@@ -11,4 +11,5 @@ The steps are:
 7. Change Monitor Technology to Fixed Refresh
 8. Click Apply
 
+<img width="638" alt="settings" src="https://user-images.githubusercontent.com/32502411/154841045-97ab1183-5dab-4726-941c-964487162a54.png">
 
