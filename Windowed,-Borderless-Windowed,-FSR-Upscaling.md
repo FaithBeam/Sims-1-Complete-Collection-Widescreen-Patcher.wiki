@@ -19,7 +19,7 @@ Make sure to also set the shortcut to run as administrator and run it in compati
 
 # Borderless Windowed + FSR Upscaling
 
-This is my favorite way to play, and I think this method is best if your monitor is 1440p and 4k.
+This is my preferred way to play, and I think this method is best if your monitor is 1440p and 4k.
 
 1. Create the shortcut with the steps from the Windowed section
 2. Patch your Sims exe to something lower than your desktop resolution. For example, if your monitor resolution is 4k or 1440p, patch your exe to 1080p.
