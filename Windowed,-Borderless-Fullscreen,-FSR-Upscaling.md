@@ -11,15 +11,14 @@ Make sure to also set the shortcut to run as administrator and run it in compati
 
 ![](https://i.imgur.com/iBkBpUB.png)
 
-# Borderless Windowed
+# Borderless Fullscreen (Option #1)
 
-1. Create the shortcut with the steps above
-2. Patch your Sims exe with the patcher to the same resolution as your desktop. For example, your desktop resolution is 1920x1080, patch the exe to be the same.
-3. Run from the shortcut you created
+1. Run the Widescreen Patcher and choose the DDrawCompat wrapper
+2. Click Patch
+3. Click Yes to Enable borderless fullscreen
+4. Run game
 
-# Borderless Windowed + FSR Upscaling
-
-This is my preferred way to play, and I think this method is best if your monitor is 1440p and 4k.
+# Borderless Fullscreen (Option #2)
 
 1. Create the shortcut with the steps from the Windowed section
 2. Patch your Sims exe to something lower than your desktop resolution. For example, if your monitor resolution is 4k or 1440p, patch your exe to 1080p.
