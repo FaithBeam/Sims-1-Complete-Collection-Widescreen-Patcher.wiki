@@ -8,6 +8,15 @@ Edit values for jobs in different career paths. This works by extracting the wor
 2. Select a job from the job list
 3. Modify skills, mood changes, salary, vehicle, and shift time as desired
 
+## Skills and Friends Notes
+
+* Skill values are in multiples of 100 so the range of acceptable values are 0-1000 (0-10)
+
+## Mood Changes Notes
+
+* Negative values decrease your mood per hour during the shift
+* Positive values increase your mood per hour during the shift
+
 ## File > Open
 
 Open a loose work.iff file.
