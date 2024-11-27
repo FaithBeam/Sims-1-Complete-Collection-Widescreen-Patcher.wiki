@@ -17,6 +17,10 @@ Edit values for jobs in different career paths. This works by extracting the wor
 * Negative values decrease your mood per hour during the shift
 * Positive values increase your mood per hour during the shift
 
+## Mood Changes per Shift Notes
+
+* This shows the total amount of mood changes that will occur per need over the course of the total shift
+
 ## File > Open
 
 Open a loose work.iff file.
