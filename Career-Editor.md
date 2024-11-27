@@ -4,7 +4,9 @@ Edit values for jobs in different career paths. This works by extracting the wor
 
 ## Usage
 
-1. Click the Career Name drop down to select your career path
+1. Select a career from the Career Name drop down
+2. Select a job from the job list
+3. Modify skills, mood changes, salary, vehicle, and shift time as desired
 
 ## File > Open
 
